@@ -6,8 +6,7 @@ import {
 } from "lucide-react";
 import Swipe from "@/components/Swipe";
 import CourseEnrollModal from "@/components/CourseEnrollModal";
-
-const API_URL = process.env.NEXT_PUBLIC_API_URL || "http://localhost:5000";
+import { API_URL } from "@/lib/apiUrl";
 
 /** Icon names come from the admin (server/src/course-plans/course-plans.ts → COURSE_ICONS). */
 const ICONS = {

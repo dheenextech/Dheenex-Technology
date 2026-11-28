@@ -8,8 +8,9 @@ import {
 import PricingSignupModal from "@/components/dheenex-one/PricingSignupModal";
 import { SectionHeading, Reveal } from "@/components/dheenex-one/ui";
 import Swipe from "@/components/Swipe";
+import { API_URL } from "@/lib/apiUrl";
 
-const API_URL = process.env.NEXT_PUBLIC_API_URL || "http://localhost:5000";
+
 
 const formatPrice = (amount, currency = "INR") => {
   try {

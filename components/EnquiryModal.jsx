@@ -19,6 +19,7 @@ import {
   ShieldCheck,
   Sparkles,
 } from "lucide-react";
+import { API_URL } from "@/lib/apiUrl";
 
 const TYPES = [
   { value: "Student", title: "I'm a student", text: "Courses & internships", icon: GraduationCap },
@@ -85,8 +86,7 @@ export default function EnquiryModal({ isOpen, onClose }) {
     setLoading(true);
     setError("");
     try {
-      const apiUrl = process.env.NEXT_PUBLIC_API_URL || "http://localhost:5000";
-      const res = await fetch(`${apiUrl}/enquiries`, {
+      const res = await fetch(`${API_URL}/enquiries`, {
         method: "POST",
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify({ ...formData, type }),

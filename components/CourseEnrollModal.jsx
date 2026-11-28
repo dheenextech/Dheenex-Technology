@@ -3,8 +3,7 @@
 import { useCallback, useEffect, useState } from "react";
 import { motion, AnimatePresence, useDragControls } from "framer-motion";
 import { X, CheckCircle2, User, Mail, Phone, School, MapPin, GraduationCap, Loader2, ArrowRight, Clock, ShieldCheck } from "lucide-react";
-
-const API_URL = process.env.NEXT_PUBLIC_API_URL || "http://localhost:5000";
+import { API_URL } from "@/lib/apiUrl";
 
 const MODES = [
   { value: "Offline", label: "Classroom" },
