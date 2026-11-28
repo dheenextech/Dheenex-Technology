@@ -1,11 +1,11 @@
 "use client";
 
-import { useEffect, useMemo, useState } from "react";
+import { useCallback, useEffect, useMemo, useState } from "react";
 import {
   Layers, Coffee, Code2, Atom, Smartphone, Palette, Server, Leaf, Binary, Globe, Database, Cpu, Check, Clock, ArrowRight,
 } from "lucide-react";
 import Swipe from "@/components/Swipe";
-import EnquiryModal from "@/components/EnquiryModal";
+import CourseEnrollModal from "@/components/CourseEnrollModal";
 
 const API_URL = process.env.NEXT_PUBLIC_API_URL || "http://localhost:5000";
 
@@ -35,7 +35,7 @@ const formatPrice = (n) => `₹${Number(n).toLocaleString("en-IN")}`;
 const formatDate = (d) => new Date(`${d}T00:00:00`).toLocaleDateString("en-IN", { day: "numeric", month: "short" });
 
 export default function Courses() {
-  const [open, setOpen] = useState(false);
+  const [enrolling, setEnrolling] = useState(null);
   const [courses, setCourses] = useState(FALLBACK);
   const [category, setCategory] = useState("All");
 
@@ -48,6 +48,7 @@ export default function Courses() {
     return () => ctrl.abort();
   }, []);
 
+  const closeEnroll = useCallback(() => setEnrolling(null), []);
   const categories = useMemo(() => ["All", ...new Set(courses.map((c) => c.category).filter(Boolean))], [courses]);
   const shown = category === "All" ? courses : courses.filter((c) => c.category === category);
   const popularIndex = Math.max(0, shown.findIndex((c) => c.popular));
@@ -153,7 +154,7 @@ export default function Courses() {
 
                 <button
                   type="button"
-                  onClick={() => setOpen(true)}
+                  onClick={() => setEnrolling(course)}
                   className={`inline-flex items-center justify-center gap-2 w-full py-3 rounded-xl font-semibold transition-colors ${
                     course.popular
                       ? "bg-blue-600 text-white hover:bg-blue-700"
@@ -168,7 +169,7 @@ export default function Courses() {
         </Swipe>
       </div>
 
-      <EnquiryModal isOpen={open} onClose={() => setOpen(false)} />
+      <CourseEnrollModal course={enrolling} onClose={closeEnroll} />
     </section>
   );
 }
