@@ -16,6 +16,7 @@ import {
   PhoneCall,
   Settings2,
   Laptop,
+  GraduationCap,
 } from "lucide-react";
 import { motion, AnimatePresence } from "framer-motion";
 import clsx from "clsx";
@@ -27,6 +28,7 @@ const navLinks = [
   { name: "How We Work", href: "#process", icon: Settings2 },
   { name: "Projects", href: "#projects", icon: Laptop },
   { name: "Services", href: "#services", icon: Briefcase },
+  { name: "Courses", href: "#courses", icon: GraduationCap },
   { name: "Contact", href: "#contact", icon: PhoneCall },
 ];
 

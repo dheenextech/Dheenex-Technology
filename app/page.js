@@ -8,6 +8,7 @@ import WhatWeDo from "@/components/WhatWeDo";
 import WhoWeServe from "@/components/WhoWeServe";
 import Process from "@/components/Process";
 import Projects from "@/components/Projects";
+import Courses from "@/components/Courses";
 
 
 export default function Home() {
@@ -20,6 +21,7 @@ export default function Home() {
       <Process />
       <Projects />
       <Services />
+      <Courses />
       <WhoWeServe />
       <CallToAction />
       <Footer />
