@@ -6,7 +6,7 @@ import { AnimatePresence, motion } from "framer-motion";
 import Link from "next/link";
 import Image from "next/image";
 import { usePathname } from "next/navigation";
-import { Menu, X, ArrowRight, LogIn, Sparkles, Users, Award, Tag, HelpCircle, LifeBuoy, BookOpen, Globe, ChevronRight } from "lucide-react";
+import { Menu, X, ArrowRight, LogIn, Sparkles, Users, Award, Tag, HelpCircle, LifeBuoy, Globe, ChevronRight } from "lucide-react";
 
 const ADMIN_LOGIN = process.env.NEXT_PUBLIC_ADMIN_URL ? `${process.env.NEXT_PUBLIC_ADMIN_URL.replace(/\/+$/, "")}/login` : "http://localhost:3000/login";
 
@@ -19,7 +19,6 @@ const SECTIONS = [
 ];
 const PAGES = [
   { href: "/dheenex-one/help", label: "Help", icon: LifeBuoy },
-  { href: "/dheenex-one/docs", label: "Docs", icon: BookOpen },
 ];
 
 const noopSubscribe = () => () => {};

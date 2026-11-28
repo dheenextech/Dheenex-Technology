@@ -15,6 +15,10 @@ const nextConfig = {
   async headers() {
     return [{ source: "/:path*", headers: SECURITY_HEADERS }];
   },
+  // The DheeneX One docs page was removed; old links go to the Help center
+  async redirects() {
+    return [{ source: "/dheenex-one/docs", destination: "/dheenex-one/help", permanent: true }];
+  },
   // `swcMinify` and `experimental.appDir` were removed: both are always on in this Next.js version
 };
 

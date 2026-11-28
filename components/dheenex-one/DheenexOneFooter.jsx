@@ -17,7 +17,6 @@ const COLS = [
     title: "Help",
     links: [
       { href: "/dheenex-one/help", label: "Help center" },
-      { href: "/dheenex-one/docs", label: "Docs" },
       { href: "/dheenex-one/support", label: "Support" },
       { href: "/", label: "DheeneX main website" },
     ],
