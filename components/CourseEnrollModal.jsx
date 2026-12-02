@@ -20,7 +20,6 @@ const EMPTY = {
 
 const inputCls =
   "w-full pl-11 pr-4 py-3 text-base bg-gray-50 border border-gray-200 rounded-2xl outline-none text-gray-900 placeholder:text-gray-400 transition focus:bg-white focus:border-blue-500 focus:ring-4 focus:ring-blue-500/10";
-const formatPrice = (n) => `₹${Number(n).toLocaleString("en-IN")}`;
 
 function Field({ label, icon: Icon, optional, children }) {
   return (
@@ -126,9 +125,6 @@ export default function CourseEnrollModal({ course, onClose }) {
     setLoading(false);
   };
 
-  const final = course ? course.finalPrice ?? course.price : 0;
-  const discounted = course && final < course.price;
-
   return (
     <AnimatePresence>
       {open && (
@@ -150,7 +146,7 @@ export default function CourseEnrollModal({ course, onClose }) {
             onDragEnd={(_, info) => (info.offset.y > 120 || info.velocity.y > 600) && close()}
             className="relative w-full max-w-lg bg-white rounded-t-[28px] sm:rounded-3xl shadow-2xl flex flex-col max-h-[94dvh] sm:max-h-[90dvh] overflow-hidden"
           >
-            {/* Header: the chosen course and its price */}
+            {/* Header: the chosen course and its duration */}
             <div onPointerDown={(e) => drag.start(e)} className="relative shrink-0 bg-gradient-to-br from-blue-50 via-white to-emerald-50 px-5 sm:px-7 pt-3 sm:pt-6 pb-5 touch-none">
               <div className="sm:hidden mx-auto mb-4 h-1.5 w-12 rounded-full bg-gray-300" aria-hidden="true" />
               <button
@@ -165,9 +161,6 @@ export default function CourseEnrollModal({ course, onClose }) {
               <p className="text-xs font-bold uppercase tracking-wider text-blue-600">Enroll in</p>
               <h2 id="enroll-title" className="text-xl sm:text-2xl font-bold text-gray-900 leading-tight pr-10">{course.title}</h2>
               <div className="mt-2 flex flex-wrap items-center gap-x-3 gap-y-1 text-sm">
-                <span className="font-bold text-gray-900 text-lg">{formatPrice(final)}</span>
-                {discounted && <span className="text-gray-400 line-through">{formatPrice(course.price)}</span>}
-                {discounted && course.discountLabel && <span className="text-emerald-700 font-medium">{course.discountLabel}</span>}
                 <span className="inline-flex items-center gap-1 text-gray-500"><Clock className="w-4 h-4" aria-hidden="true" /> {course.duration}</span>
               </div>
             </div>

@@ -4,6 +4,7 @@ import "./globals.css";
 import BottomNav from "@/components/BottomNav";
 import WhatsAppChat from "@/components/WhatsAppChat";
 import MotionProvider from "@/components/MotionProvider";
+import { COMPANY, DESCRIPTION, KEYWORDS, SITE_URL } from "@/lib/seo";
 
 // Same font as the DheeneX One admin app (variable font: every weight 100-900)
 const lexend = Lexend({ variable: "--font-lexend", subsets: ["latin"], display: "swap" });
@@ -14,93 +15,52 @@ export const viewport = {
   themeColor: "#ffffff",
 };
 
+/**
+ * Site-wide search settings. Each page adds its own title, description and canonical link (lib/seo.js → pageMetadata);
+ * page titles get " | DHEENEX TECHNOLOGIES" added. Favicon: app/icon.png and app/apple-icon.png (/dheenex-one has its own).
+ */
 export const metadata = {
-  title: "DHEENEX TECHNOLOGIES | Leading Web & Mobile App Development Agency in India",
-  description:
-    "DHEENEX TECHNOLOGIES provides premium web development, mobile app solutions, and custom software engineering. Specializing in SaaS, E-commerce, and Fintech apps in Perambalur, Coimbatore, and across India.",
-
-  keywords: [
-    "DHEENEX TECHNOLOGIES",
-    "Web Development India",
-    "Mobile App Development Perambalur",
-    "Custom Software Development",
-    "E-commerce Website Design",
-    "SaaS Product Development",
-    "UI/UX Design Services",
-    "Next.js Agency India",
-    "React Native App Development",
-    "Fintech App Solutions",
-    "Admin Dashboard Development",
-    "Cloud Infrastructure Services",
-    "SEO Services for Businesses",
-    "API Development and Integration",
-    "Full Stack Development",
-    "Frontend Development Services",
-    "Backend Engineering",
-    "Node.js Development",
-    "Real-time Inventory Systems",
-    "CRM Software Development",
-    "Digital Transformation Agency",
-    "Tech Support for Startups",
-    "IT Consulting Perambalur",
-    "App Development Tamil Nadu",
-    "Web Design Coimbatore",
-    "Progressive Web Apps (PWA)",
-    "Responsive Web Design",
-    "Hybrid Mobile Applications",
-    "Scalable Web Applications",
-    "Affordable IT Solutions India",
-    "Software Startup Solutions",
-    "Web Portals Development"
-  ],
-
-  // Favicon: app/icon.png and app/apple-icon.png (DheeneX Technology "D" icon); /dheenex-one has its own
-
-  /* 🔹 Open Graph (Facebook, Instagram, LinkedIn) */
+  metadataBase: new URL(SITE_URL),
+  title: {
+    default: "DHEENEX TECHNOLOGIES | Web Development, Mobile App & Digital Solutions in Perambalur, Tamil Nadu",
+    template: "%s | DHEENEX TECHNOLOGIES",
+  },
+  description: DESCRIPTION,
+  keywords: KEYWORDS,
+  applicationName: COMPANY,
+  authors: [{ name: COMPANY, url: SITE_URL }],
+  creator: COMPANY,
+  publisher: COMPANY,
+  category: "technology",
+  formatDetection: { telephone: true, email: true, address: true },
   openGraph: {
-    title: "DHEENEX TECHNOLOGIES | High-Performance Web & Mobile Solutions",
-    description:
-      "Transform your business with DHEENEX TECHNOLOGIES's professional web and mobile development services. Specializing in scalable digital products.",
-    url: "https://www.DHEENEX TECHNOLOGIES.com",
-    siteName: "DHEENEX TECHNOLOGIES",
-    images: [
-      {
-        url: "/dheenex-technology-og.jpg",
-        width: 1200,
-        height: 630,
-        alt: "DHEENEX TECHNOLOGIES - Premium Web & App Development",
-      },
-    ],
+    title: "DHEENEX TECHNOLOGIES | Web Development, Mobile App & Digital Solutions",
+    description: DESCRIPTION,
+    siteName: COMPANY,
+    images: [{ url: "/dheenex-technology-og.jpg", width: 1200, height: 630, alt: "DHEENEX TECHNOLOGIES: web development, mobile apps and digital solutions" }],
     locale: "en_IN",
     type: "website",
   },
-
-  /* 🔹 Twitter Support */
   twitter: {
     card: "summary_large_image",
-    title: "DHEENEX TECHNOLOGIES | Expert Software Development Agency",
-    description:
-      "Building the next generation of web and mobile applications for global businesses.",
+    title: "DHEENEX TECHNOLOGIES | Web Development, Mobile App & Digital Solutions",
+    description: DESCRIPTION,
     images: ["/dheenex-technology-og.jpg"],
   },
-  
-  /* 🔹 Robots & Search Indexing */
   robots: {
     index: true,
     follow: true,
-    googleBot: {
-      index: true,
-      follow: true,
-      'max-video-preview': -1,
-      'max-image-preview': 'large',
-      'max-snippet': -1,
-    },
+    googleBot: { index: true, follow: true, "max-video-preview": -1, "max-image-preview": "large", "max-snippet": -1 },
+  },
+  other: {
+    "geo.region": "IN-TN",
+    "geo.placename": "Perambalur, Tamil Nadu, India",
   },
 };
 
 export default function RootLayout({ children }) {
   return (
-    <html lang="en" suppressHydrationWarning className={lexend.variable}>
+    <html lang="en-IN" suppressHydrationWarning className={lexend.variable}>
       <body className="bg-white text-black dark:bg-gray-900 dark:text-white transition-colors duration-300 relative">
         {/* Hide the "New launch" bar before first paint when it was closed in this session (see Navbar) */}
         <Script id="announce-state" strategy="beforeInteractive">

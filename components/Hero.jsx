@@ -1,7 +1,7 @@
 "use client";
 
 import { motion } from "framer-motion";
-import { ArrowRight, Trophy, Users, Award, Star } from "lucide-react";
+import { ArrowRight, Trophy, Users, Award, Star, MapPin } from "lucide-react";
 import Link from "next/link";
 import dynamic from "next/dynamic";
 import { useState } from "react";
@@ -72,8 +72,18 @@ export default function Hero() {
 
           {/* DESCRIPTION */}
           <p className="mt-3 sm:mt-4 text-base text-gray-600 max-w-sm sm:max-w-md mx-auto lg:mx-0 leading-relaxed">
-            DHEENEX TECHNOLOGIES specializes in modern <span className="font-semibold text-blue-900">web development and mobile app solutions.</span>
-            We help companies grow by building innovative digital products across all platforms.
+            DHEENEX TECHNOLOGIES specializes in modern <span className="font-semibold text-blue-900">web development, mobile app development and digital solutions.</span>{" "}
+            From Perambalur, Tamil Nadu, we help businesses across India grow with innovative digital products on every platform.
+          </p>
+
+          {/* SOLUTIONS + LOCATION */}
+          <ul className="mt-4 flex flex-wrap gap-2 justify-center lg:justify-start" aria-label="Our solutions">
+            {["Web Development", "Mobile App Development", "Digital Solutions"].map((s) => (
+              <li key={s} className="px-3 py-1 rounded-full text-xs sm:text-sm font-semibold bg-blue-50 text-blue-900 border border-blue-100">{s}</li>
+            ))}
+          </ul>
+          <p className="mt-3 flex items-center gap-1.5 justify-center lg:justify-start text-sm text-gray-500">
+            <MapPin className="w-4 h-4 text-blue-800 shrink-0" aria-hidden="true" /> Perambalur, Tamil Nadu · Serving clients across India
           </p>
 
           {/* BUTTONS */}

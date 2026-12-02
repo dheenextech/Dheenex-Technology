@@ -7,11 +7,16 @@ import { DheenexOneAudience, DheenexOneStart, DheenexOneSecurity } from "@/compo
 import DheenexOnePricing from "@/components/dheenex-one/DheenexOnePricing";
 import DheenexOneCTA, { DheenexOneFAQ } from "@/components/dheenex-one/DheenexOneCTA";
 import DheenexOneFooter from "@/components/dheenex-one/DheenexOneFooter";
+import { pageMetadata } from "@/lib/seo";
 
 export const metadata = {
-  title: "DheeneX One | Run your whole organization from one place",
-  description:
-    "DheeneX One brings people, attendance and leave, payroll, projects and tasks, clients and quotations, invoices, your website and college work into one simple app for companies, colleges and institutes. 14-day free trial.",
+  ...pageMetadata({
+    title: "DheeneX One | Run your whole organization from one place",
+    description:
+      "DheeneX One brings people, attendance and leave, payroll, projects and tasks, clients and quotations, invoices, your website and college work into one simple app for companies, colleges and institutes. 14-day free trial.",
+    path: "/dheenex-one",
+  }),
+  title: { absolute: "DheeneX One | Run your whole organization from one place" },
 };
 
 export default function DheenexOnePage() {

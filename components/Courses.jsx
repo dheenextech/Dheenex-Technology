@@ -7,31 +7,13 @@ import {
 import Swipe from "@/components/Swipe";
 import CourseEnrollModal from "@/components/CourseEnrollModal";
 import { API_URL } from "@/lib/apiUrl";
+import { COURSES as FALLBACK } from "@/data/courses";
 
 /** Icon names come from the admin (server/src/course-plans/course-plans.ts → COURSE_ICONS). */
 const ICONS = {
   layers: Layers, coffee: Coffee, code: Code2, atom: Atom, smartphone: Smartphone, palette: Palette,
   server: Server, leaf: Leaf, binary: Binary, globe: Globe, database: Database, cpu: Cpu,
 };
-
-/** Shown while loading and if the API can't be reached. The real list is edited in admin → Course Plans. */
-const FALLBACK = [
-  { id: "mern", title: "Full Stack Development (MERN)", category: "Full Stack", icon: "layers", price: 6999, finalPrice: 6999, duration: "4 months", popular: true, topics: ["MongoDB, Express, React, Node.js", "REST APIs & authentication", "Live projects + deployment", "Certificate & internship"] },
-  { id: "java", title: "Java Programming", category: "Programming", icon: "coffee", price: 4000, finalPrice: 4000, duration: "2 months", topics: ["Core Java & OOP", "Collections & exceptions", "JDBC & mini projects", "Course certificate"] },
-  { id: "python", title: "Python Programming", category: "Programming", icon: "code", price: 4000, finalPrice: 4000, duration: "2 months", topics: ["Python basics to advanced", "File handling & libraries", "Mini projects", "Course certificate"] },
-  { id: "nextjs", title: "Next.js Development", category: "Frontend", icon: "globe", price: 4999, finalPrice: 4999, duration: "2 months", topics: ["React + Next.js App Router", "Server components & API routes", "SEO, auth & deployment", "Course certificate"] },
-  { id: "nestjs", title: "NestJS Backend Development", category: "Backend", icon: "server", price: 4999, finalPrice: 4999, duration: "2 months", topics: ["TypeScript & NestJS modules", "REST APIs, Prisma & PostgreSQL", "JWT auth & testing", "Course certificate"] },
-  { id: "react-native", title: "React Native App Development", category: "Mobile", icon: "smartphone", price: 5999, finalPrice: 5999, duration: "2.5 months", topics: ["React Native & Expo", "Navigation, state & APIs", "Android & iOS app project", "Course certificate"] },
-  { id: "dsa", title: "Data Structures & Algorithms (DSA)", category: "Programming", icon: "binary", price: 3999, finalPrice: 3999, duration: "2 months", topics: ["Arrays, linked lists, trees, graphs", "Sorting, searching & DP", "Interview problem solving", "Course certificate"] },
-  { id: "spring-boot", title: "Spring Boot Development", category: "Backend", icon: "leaf", price: 5999, finalPrice: 5999, duration: "3 months", topics: ["Spring Boot & Spring Data JPA", "REST APIs & Spring Security", "MySQL & microservices basics", "Course certificate"] },
-  { id: "django", title: "Django Web Development", category: "Backend", icon: "database", price: 4999, finalPrice: 4999, duration: "2 months", topics: ["Django models, views & templates", "Django REST Framework", "Auth & deployment", "Course certificate"] },
-  { id: "react", title: "React Frontend Development", category: "Frontend", icon: "atom", price: 3999, finalPrice: 3999, duration: "6 weeks", topics: ["HTML, CSS & JavaScript", "React hooks & routing", "Responsive UI projects", "Course certificate"] },
-  { id: "flutter", title: "Flutter App Development", category: "Mobile", icon: "smartphone", price: 4999, finalPrice: 4999, duration: "2 months", topics: ["Dart & Flutter widgets", "Firebase integration", "Android & iOS app project", "Course certificate"] },
-  { id: "uiux", title: "UI/UX Design", category: "Design", icon: "palette", price: 2999, finalPrice: 2999, duration: "6 weeks", topics: ["Design principles", "Figma wireframes & prototypes", "Portfolio case study", "Course certificate"] },
-];
-
-const formatPrice = (n) => `₹${Number(n).toLocaleString("en-IN")}`;
-const formatDate = (d) => new Date(`${d}T00:00:00`).toLocaleDateString("en-IN", { day: "numeric", month: "short" });
 
 export default function Courses() {
   const [enrolling, setEnrolling] = useState(null);
@@ -59,13 +41,13 @@ export default function Courses() {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="text-center mb-6 md:mb-10">
           <h2 className="text-blue-600 dark:text-blue-400 font-semibold tracking-wide uppercase text-sm mb-2">
-            Courses & Plans
+            Courses
           </h2>
           <h3 className="text-[1.75rem] leading-tight sm:text-3xl md:text-4xl font-bold text-gray-900 dark:text-white">
             Learn Job-Ready Skills
           </h3>
           <p className="mt-3 text-gray-600 dark:text-gray-400 max-w-2xl mx-auto">
-            Hands-on training with real projects, mentor support and a certificate on completion.
+            AI, full stack, programming, app development and data courses with real projects, mentor support and a certificate on completion.
           </p>
         </div>
 
@@ -100,8 +82,6 @@ export default function Courses() {
         >
           {shown.map((course) => {
             const Icon = ICONS[course.icon] || Code2;
-            const final = course.finalPrice ?? course.price;
-            const discounted = final < course.price;
             return (
               <div
                 key={course.id}
@@ -115,11 +95,6 @@ export default function Courses() {
                   {course.popular && (
                     <span className="px-3 py-1 rounded-full text-[11px] font-bold uppercase tracking-wider bg-blue-600 text-white">Most popular</span>
                   )}
-                  {discounted && (
-                    <span className="px-3 py-1 rounded-full text-[11px] font-bold uppercase tracking-wider bg-emerald-600 text-white">
-                      {course.discountPercent ? `${course.discountPercent}% off` : "Offer"}
-                    </span>
-                  )}
                 </div>
 
                 <div className="flex items-center gap-3 mb-5">
@@ -129,16 +104,7 @@ export default function Courses() {
                   <h4 className="text-lg md:text-xl font-bold text-gray-900 dark:text-white leading-snug">{course.title}</h4>
                 </div>
 
-                <div className="flex items-baseline flex-wrap gap-x-2 mb-1">
-                  <span className="text-3xl md:text-4xl font-extrabold text-gray-900 dark:text-white">{formatPrice(final)}</span>
-                  {discounted && <span className="text-lg text-gray-400 line-through">{formatPrice(course.price)}</span>}
-                </div>
-                {discounted && (course.discountLabel || course.discountEndsAt) && (
-                  <p className="text-sm font-medium text-emerald-700 dark:text-emerald-400">
-                    {[course.discountLabel, course.discountEndsAt && `till ${formatDate(course.discountEndsAt)}`].filter(Boolean).join(" · ")}
-                  </p>
-                )}
-                <p className="flex items-center gap-1.5 text-sm text-gray-500 dark:text-gray-400 mt-1 mb-6">
+                <p className="flex items-center gap-1.5 text-sm text-gray-500 dark:text-gray-400 mb-6">
                   <Clock className="w-4 h-4" aria-hidden="true" /> {course.duration}
                 </p>
 
