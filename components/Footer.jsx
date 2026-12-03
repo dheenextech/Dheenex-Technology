@@ -41,7 +41,7 @@ const socialLinks = [
   {
     name: "LinkedIn",
     icon: Linkedin,
-    url: "https://www.linkedin.com/company/DHEENEX TECHNOLOGY/"
+    url: "https://www.linkedin.com/company/dheenex/"
   }
 ];
 
