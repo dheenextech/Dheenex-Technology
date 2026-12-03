@@ -9,7 +9,7 @@ import { usePathname } from "next/navigation";
 import { Menu, X, ArrowRight, LogIn, Sparkles, Users, Award, Tag, HelpCircle, LifeBuoy, Globe, ChevronRight } from "lucide-react";
 
 // The live admin's sign-in page (NEXT_PUBLIC_ADMIN_URL overrides it). Never localhost: visitors don't have it.
-const ADMIN_LOGIN = `${(process.env.NEXT_PUBLIC_ADMIN_URL || "https://dheenex-admin.vercel.app").replace(/\/+$/, "")}/login`;
+const ADMIN_LOGIN = `${(process.env.NEXT_PUBLIC_ADMIN_URL || "https://admin.dheenex.com").replace(/\/+$/, "")}/login`;
 
 const SECTIONS = [
   { id: "tour", label: "Product", hint: "See every screen", icon: Sparkles },

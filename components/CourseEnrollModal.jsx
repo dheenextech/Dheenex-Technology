@@ -2,7 +2,7 @@
 
 import { useCallback, useEffect, useState } from "react";
 import { motion, AnimatePresence, useDragControls } from "framer-motion";
-import { X, CheckCircle2, User, Mail, Phone, School, MapPin, GraduationCap, Loader2, ArrowRight, Clock, ShieldCheck } from "lucide-react";
+import { X, CheckCircle2, User, Mail, Phone, School, MapPin, GraduationCap, Loader2, ArrowRight, ShieldCheck } from "lucide-react";
 import { API_URL } from "@/lib/apiUrl";
 
 const MODES = [
@@ -146,7 +146,7 @@ export default function CourseEnrollModal({ course, onClose }) {
             onDragEnd={(_, info) => (info.offset.y > 120 || info.velocity.y > 600) && close()}
             className="relative w-full max-w-lg bg-white rounded-t-[28px] sm:rounded-3xl shadow-2xl flex flex-col max-h-[94dvh] sm:max-h-[90dvh] overflow-hidden"
           >
-            {/* Header: the chosen course and its duration */}
+            {/* Header: the chosen course */}
             <div onPointerDown={(e) => drag.start(e)} className="relative shrink-0 bg-gradient-to-br from-blue-50 via-white to-emerald-50 px-5 sm:px-7 pt-3 sm:pt-6 pb-5 touch-none">
               <div className="sm:hidden mx-auto mb-4 h-1.5 w-12 rounded-full bg-gray-300" aria-hidden="true" />
               <button
@@ -160,9 +160,6 @@ export default function CourseEnrollModal({ course, onClose }) {
               </button>
               <p className="text-xs font-bold uppercase tracking-wider text-blue-600">Enroll in</p>
               <h2 id="enroll-title" className="text-xl sm:text-2xl font-bold text-gray-900 leading-tight pr-10">{course.title}</h2>
-              <div className="mt-2 flex flex-wrap items-center gap-x-3 gap-y-1 text-sm">
-                <span className="inline-flex items-center gap-1 text-gray-500"><Clock className="w-4 h-4" aria-hidden="true" /> {course.duration}</span>
-              </div>
             </div>
 
             {done ? (
