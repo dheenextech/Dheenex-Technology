@@ -17,13 +17,13 @@ export const viewport = {
 
 /**
  * Site-wide search settings. Each page adds its own title, description and canonical link (lib/seo.js → pageMetadata);
- * page titles get " | DHEENEX TECHNOLOGIES" added. Favicon: app/icon.png and app/apple-icon.png (/dheenex-one has its own).
+ * page titles get " | DHEENEX TECHNOLOGY" added. Favicon: app/icon.png and app/apple-icon.png (/dheenex-one has its own).
  */
 export const metadata = {
   metadataBase: new URL(SITE_URL),
   title: {
-    default: "DHEENEX TECHNOLOGIES | Web Development, Mobile App & Digital Solutions in Perambalur, Tamil Nadu",
-    template: "%s | DHEENEX TECHNOLOGIES",
+    default: "DHEENEX TECHNOLOGY | Web Development, Mobile App & Digital Solutions in Perambalur, Tamil Nadu",
+    template: "%s | DHEENEX TECHNOLOGY",
   },
   description: DESCRIPTION,
   keywords: KEYWORDS,
@@ -34,16 +34,16 @@ export const metadata = {
   category: "technology",
   formatDetection: { telephone: true, email: true, address: true },
   openGraph: {
-    title: "DHEENEX TECHNOLOGIES | Web Development, Mobile App & Digital Solutions",
+    title: "DHEENEX TECHNOLOGY | Web Development, Mobile App & Digital Solutions",
     description: DESCRIPTION,
     siteName: COMPANY,
-    images: [{ url: "/dheenex-technology-og.jpg", width: 1200, height: 630, alt: "DHEENEX TECHNOLOGIES: web development, mobile apps and digital solutions" }],
+    images: [{ url: "/dheenex-technology-og.jpg", width: 1200, height: 630, alt: "DHEENEX TECHNOLOGY: web development, mobile apps and digital solutions" }],
     locale: "en_IN",
     type: "website",
   },
   twitter: {
     card: "summary_large_image",
-    title: "DHEENEX TECHNOLOGIES | Web Development, Mobile App & Digital Solutions",
+    title: "DHEENEX TECHNOLOGY | Web Development, Mobile App & Digital Solutions",
     description: DESCRIPTION,
     images: ["/dheenex-technology-og.jpg"],
   },

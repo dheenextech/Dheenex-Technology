@@ -105,7 +105,7 @@ export default function DheenexOneNavbar() {
             by
             <Image src="/dheenex-technology-icon.png" alt="" width={16} height={16} className="h-4 w-4 dark:hidden" />
             <Image src="/dheenex-technology-icon-white.png" alt="" width={16} height={16} className="hidden h-4 w-4 dark:block" />
-            DheeneX Technologies
+            DheeneX Technology
           </Link>
         </div>
 
@@ -203,7 +203,7 @@ export default function DheenexOneNavbar() {
                       ))}
                     </ul>
                     <Link href="/" onClick={() => setOpen(false)} className="mx-1 mt-2 flex items-center gap-2 rounded-2xl px-3 py-3 text-sm text-gray-500 hover:bg-gray-50">
-                      <Globe className="h-4 w-4" aria-hidden="true" /> DheeneX Technologies main website
+                      <Globe className="h-4 w-4" aria-hidden="true" /> DheeneX Technology main website
                     </Link>
                   </div>
 

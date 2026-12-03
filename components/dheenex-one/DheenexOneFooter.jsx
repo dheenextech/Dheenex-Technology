@@ -68,7 +68,7 @@ export default function DheenexOneFooter() {
 
         <div className="mt-10 md:mt-14 flex flex-col items-center justify-between gap-3 border-t border-gray-200 pt-6 text-xs text-gray-500 dark:border-gray-800 dark:text-gray-400 sm:flex-row">
           <p>© {new Date().getFullYear()} DheeneX One. All rights reserved.</p>
-          <p>Made by DheeneX Technologies</p>
+          <p>Made by DheeneX Technology</p>
         </div>
       </div>
     </footer>

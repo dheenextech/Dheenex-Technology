@@ -72,7 +72,7 @@ export default function Hero() {
 
           {/* DESCRIPTION */}
           <p className="mt-3 sm:mt-4 text-base text-gray-600 max-w-sm sm:max-w-md mx-auto lg:mx-0 leading-relaxed">
-            DHEENEX TECHNOLOGIES specializes in modern <span className="font-semibold text-blue-900">web development, mobile app development and digital solutions.</span>{" "}
+            DHEENEX TECHNOLOGY specializes in modern <span className="font-semibold text-blue-900">web development, mobile app development and digital solutions.</span>{" "}
             From Perambalur, Tamil Nadu, we help businesses across India grow with innovative digital products on every platform.
           </p>
 

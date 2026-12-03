@@ -50,7 +50,7 @@ export default function TermsAndConditions() {
                                     1. Acceptance of Terms
                                 </h2>
                                 <p>
-                                    By accessing and using the website and services of <strong>DHEENEX TECHNOLOGIES</strong>, you accept and agree to be bound by the terms and provision of this agreement. In addition, when using these particular services, you shall be subject to any posted guidelines or rules applicable to such services.
+                                    By accessing and using the website and services of <strong>DHEENEX TECHNOLOGY</strong>, you accept and agree to be bound by the terms and provision of this agreement. In addition, when using these particular services, you shall be subject to any posted guidelines or rules applicable to such services.
                                 </p>
                             </div>
 
@@ -75,7 +75,7 @@ export default function TermsAndConditions() {
                                     3. Intellectual Property
                                 </h2>
                                 <p>
-                                    All content included on this site, such as text, graphics, logos, button icons, images, audio clips, digital downloads, data compilations, and software, is the property of DHEENEX TECHNOLOGIES or its content suppliers and protected by international copyright laws.
+                                    All content included on this site, such as text, graphics, logos, button icons, images, audio clips, digital downloads, data compilations, and software, is the property of DHEENEX TECHNOLOGY or its content suppliers and protected by international copyright laws.
                                 </p>
                                 <p className="mt-2">
                                     All specialized project assets and custom code remain protected under the agreed-upon contract terms.
@@ -103,7 +103,7 @@ export default function TermsAndConditions() {
                                     5. Limitation of Liability
                                 </h2>
                                 <p>
-                                    In no event shall DHEENEX TECHNOLOGIES be liable for any direct, indirect, incidental, special, exemplary, or consequential damages (including, but not limited to, procurement of substitute goods or services; loss of use, data, or profits; or business interruption) however caused and on any theory of liability, whether in contract, strict liability, or tort (including negligence or otherwise) arising in any way out of the use of this website or our services.
+                                    In no event shall DHEENEX TECHNOLOGY be liable for any direct, indirect, incidental, special, exemplary, or consequential damages (including, but not limited to, procurement of substitute goods or services; loss of use, data, or profits; or business interruption) however caused and on any theory of liability, whether in contract, strict liability, or tort (including negligence or otherwise) arising in any way out of the use of this website or our services.
                                 </p>
                             </div>
 
@@ -126,7 +126,7 @@ export default function TermsAndConditions() {
                                     Any questions about these Terms & Conditions should be addressed to us at:
                                 </p>
                                 <div className="mt-4 p-6 bg-purple-50 rounded-xl border border-purple-100">
-                                    <p className="font-bold text-lg text-purple-900">DHEENEX TECHNOLOGIES</p>
+                                    <p className="font-bold text-lg text-purple-900">DHEENEX TECHNOLOGY</p>
                                     <p className="text-purple-800">Email: contact@dheenex.com</p>
                                     <p className="text-purple-800">Address: 1/291, Anna Nagar, Ogalur, Perambalur Dist, Kunnam Tk, PIN 621108</p>
                                 </div>

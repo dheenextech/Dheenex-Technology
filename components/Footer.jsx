@@ -32,12 +32,12 @@ const socialLinks = [
   {
     name: "Instagram",
     icon: Instagram,
-    url: "https://www.instagram.com/DHEENEX TECHNOLOGIES/"
+    url: "https://www.instagram.com/DHEENEX TECHNOLOGY/"
   },
   {
     name: "LinkedIn",
     icon: Linkedin,
-    url: "https://www.linkedin.com/company/DHEENEX TECHNOLOGIES/"
+    url: "https://www.linkedin.com/company/DHEENEX TECHNOLOGY/"
   }
 ];
 
@@ -89,8 +89,8 @@ export default function Footer() {
             className="col-span-2 md:col-span-1"
           >
             <Link href="/" className="inline-block mb-6 group">
-              <img src="/dheenex-technology-logo.png" alt="DheeneX Technologies" className="h-12 sm:h-14 w-auto object-contain group-hover:scale-105 transition-transform duration-300 dark:hidden" />
-              <img src="/dheenex-technology-logo-white.png" alt="DheeneX Technologies" className="hidden h-12 sm:h-14 w-auto object-contain group-hover:scale-105 transition-transform duration-300 dark:block" />
+              <img src="/dheenex-technology-logo.png" alt="DheeneX Technology" className="h-12 sm:h-14 w-auto object-contain group-hover:scale-105 transition-transform duration-300 dark:hidden" />
+              <img src="/dheenex-technology-logo-white.png" alt="DheeneX Technology" className="hidden h-12 sm:h-14 w-auto object-contain group-hover:scale-105 transition-transform duration-300 dark:block" />
             </Link>
 
             <p className="text-gray-500 dark:text-gray-400 text-sm leading-relaxed mb-6 md:mb-8">
@@ -245,7 +245,7 @@ export default function Footer() {
           
           <div className="flex flex-col md:flex-row items-center gap-2 md:gap-8">
              <p className="text-sm text-gray-500 dark:text-gray-400">
-               © {new Date().getFullYear()} <span className="font-bold text-blue-900 dark:text-white">DHEENEX TECHNOLOGIES</span>.
+               © {new Date().getFullYear()} <span className="font-bold text-blue-900 dark:text-white">DHEENEX TECHNOLOGY</span>.
              </p>
              <div className="flex items-center gap-6 text-[13px] md:text-[12px] font-medium">
                 <Link href="/privacy-policy" className="py-2 md:py-0 text-gray-400 hover:text-blue-600 transition-colors">Privacy Policy</Link>

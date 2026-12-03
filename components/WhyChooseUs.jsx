@@ -76,7 +76,7 @@ export default function WhyChooseUs() {
             </h3>
 
             <p className="text-base md:text-lg text-gray-600 dark:text-gray-400 mb-6 md:mb-8">
-              DHEENEX TECHNOLOGIES helps businesses grow online with high-performance
+              DHEENEX TECHNOLOGY helps businesses grow online with high-performance
               websites and result-driven digital marketing strategies that
               increase visibility, engagement, and conversions.
             </p>

@@ -34,7 +34,7 @@ export default function DheenexOnePrivacyPolicy() {
                 1. Introduction to DHEENEX ONE Privacy
               </h2>
               <p className="text-gray-600 dark:text-gray-300 leading-relaxed mb-4">
-                DHEENEX ONE is a unified SaaS platform developed by DHEENEX TECHNOLOGIES. Because our platform manages sensitive workforce, internship, and learning data, we take data privacy and tenant isolation extremely seriously. This Privacy Policy explains what data we collect when you use the DHEENEX ONE platform and how we protect it.
+                DHEENEX ONE is a unified SaaS platform developed by DHEENEX TECHNOLOGY. Because our platform manages sensitive workforce, internship, and learning data, we take data privacy and tenant isolation extremely seriously. This Privacy Policy explains what data we collect when you use the DHEENEX ONE platform and how we protect it.
               </p>
             </div>
 

@@ -54,7 +54,7 @@ export function LaptopStatic() {
         <div className="rounded-t-xl border-[6px] border-b-[10px] border-[#2d2d2d] bg-black shadow-2xl shadow-indigo-900/30">
           <div className="aspect-[3/2] rounded-sm bg-gradient-to-br from-[#4f46e5] to-[#9333ea] p-4 text-white">
             <p className="text-xl font-bold leading-none tracking-wide">DHEENEX</p>
-            <p className="mt-1 text-xs opacity-90">Technologies</p>
+            <p className="mt-1 text-xs opacity-90">Technology</p>
             <div className="mt-4 space-y-2">
               <div className="h-2 w-4/5 rounded bg-white/20" />
               <div className="h-2 w-3/5 rounded bg-white/20" />

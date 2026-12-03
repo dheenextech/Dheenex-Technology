@@ -14,7 +14,7 @@ const navItems = [
   { name: "Contact", href: "#contact", icon: PhoneCall },
 ];
 
-/** Phone/tablet tab bar for the main DheeneX Technologies site (the DheeneX One pages have their own menu). */
+/** Phone/tablet tab bar for the main DheeneX Technology site (the DheeneX One pages have their own menu). */
 export default function BottomNav() {
   const pathname = usePathname();
   const [isVisible, setIsVisible] = useState(true);

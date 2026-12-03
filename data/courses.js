@@ -1,5 +1,5 @@
 /**
- * The courses DHEENEX TECHNOLOGIES teaches. The website shows this list while loading and if the API can't be reached
+ * The courses DHEENEX TECHNOLOGY teaches. The website shows this list while loading and if the API can't be reached
  * (the live list is edited in admin → Course Plans; keep ids the same), and it feeds the search-engine data (lib/seo.js).
  * Prices stay in the admin (for the enquiry's fee) and are not shown on the website.
  */

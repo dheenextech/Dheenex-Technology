@@ -34,10 +34,10 @@ export default function WhatsAppChat() {
             <div className="bg-[#25D366] p-4 flex items-center justify-between text-white">
               <div className="flex items-center gap-3">
                 <div className="w-10 h-10 rounded-full bg-white/20 flex items-center justify-center">
-                  <img src="/dheenex-technology-icon-white.png" alt="DheeneX Technologies" className="w-7 h-7 object-contain" />
+                  <img src="/dheenex-technology-icon-white.png" alt="DheeneX Technology" className="w-7 h-7 object-contain" />
                 </div>
                 <div>
-                  <p className="font-bold text-sm">DHEENEX TECHNOLOGIES</p>
+                  <p className="font-bold text-sm">DHEENEX TECHNOLOGY</p>
                   <p className="text-xs opacity-90">Typically replies in minutes</p>
                 </div>
               </div>

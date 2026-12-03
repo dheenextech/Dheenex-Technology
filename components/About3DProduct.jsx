@@ -58,7 +58,7 @@ function MobileModel() {
     ctx.font = "bold 50px Arial";
     ctx.fillText("DHEENEX", 50, 100);
     ctx.font = "25px Arial";
-    ctx.fillText("Technologies", 50, 150);
+    ctx.fillText("Technology", 50, 150);
 
     // Code lines
     ctx.fillStyle = "rgba(255,255,255,0.2)";

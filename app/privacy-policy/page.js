@@ -50,7 +50,7 @@ export default function PrivacyPolicy() {
                                     1. Introduction
                                 </h2>
                                 <p>
-                                    Welcome to <strong>DHEENEX TECHNOLOGIES</strong> ("we," "our," or "us"). We respect your privacy and are committed to protecting your personal data. This privacy policy will inform you as to how we look after your personal data when you visit our website (regardless of where you visit it from) and tell you about your privacy rights and how the law protects you.
+                                    Welcome to <strong>DHEENEX TECHNOLOGY</strong> ("we," "our," or "us"). We respect your privacy and are committed to protecting your personal data. This privacy policy will inform you as to how we look after your personal data when you visit our website (regardless of where you visit it from) and tell you about your privacy rights and how the law protects you.
                                 </p>
                             </div>
 
@@ -115,7 +115,7 @@ export default function PrivacyPolicy() {
                                     If you have any questions about this privacy policy or our privacy practices, please contact us at:
                                 </p>
                                 <div className="mt-4 p-6 bg-blue-50 rounded-xl border border-blue-100">
-                                    <p className="font-bold text-lg text-blue-900">DHEENEX TECHNOLOGIES</p>
+                                    <p className="font-bold text-lg text-blue-900">DHEENEX TECHNOLOGY</p>
                                     <p className="text-blue-800">Email: contact@dheenex.com</p>
                                     <p className="text-blue-800">Address: 1/291, Anna Nagar, Ogalur, Perambalur Dist, Kunnam Tk, PIN 621108</p>
                                 </div>

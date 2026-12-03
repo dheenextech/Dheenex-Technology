@@ -40,7 +40,7 @@ function GameController() {
         ctx.font = "bold 40px Arial";
         ctx.fillText("DHEENEX", 50, 80);
         ctx.font = "25px Arial";
-        ctx.fillText("Technologies", 50, 130);
+        ctx.fillText("Technology", 50, 130);
 
         // Optional button marks
         ctx.fillStyle = "rgba(255,255,255,0.3)";

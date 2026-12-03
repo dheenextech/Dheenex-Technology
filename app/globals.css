@@ -53,7 +53,7 @@ html {
   }
 }
 /* DheeneX One product pages only: Tailwind "blue" and the darkest grays become the DheeneX One navy
-   (logo #002772). The main DheeneX Technologies site keeps its own colours. */
+   (logo #002772). The main DheeneX Technology site keeps its own colours. */
 .dx-one {
     --color-blue-50: #e8eef9;
     --color-blue-100: #d3def3;

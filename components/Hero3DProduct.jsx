@@ -43,7 +43,7 @@ function LaptopModel() {
     ctx.font = "bold 40px Arial"
     ctx.fillText("DHEENEX", 40, 80)
     ctx.font = "20px Arial"
-    ctx.fillText("Technologies", 40, 115)
+    ctx.fillText("Technology", 40, 115)
 
     return new THREE.CanvasTexture(canvas)
   }, [])

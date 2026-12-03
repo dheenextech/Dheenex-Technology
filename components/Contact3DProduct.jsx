@@ -46,7 +46,7 @@ function MonitorWithMouse() {
     ctx.font = "bold 64px Arial";
     ctx.fillText("DHEENEX", 60, 120);
     ctx.font = "30px Arial";
-    ctx.fillText("Technologies", 60, 170);
+    ctx.fillText("Technology", 60, 170);
 
     return new THREE.CanvasTexture(canvas);
   }, []);
