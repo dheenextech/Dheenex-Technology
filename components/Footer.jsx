@@ -19,6 +19,10 @@ import {
   Laptop,
   Briefcase,
   PhoneCall,
+  Code2,
+  Smartphone,
+  TrendingUp,
+  Cpu,
 } from "lucide-react";
 
 const BLUE = "#0a3d9aff";
@@ -46,7 +50,11 @@ const exploreLinks = [
   { name: "About Us", href: "#about", icon: Info },
   { name: "How We Work", href: "#process", icon: Settings2 },
   { name: "Projects", href: "#projects", icon: Laptop },
-  { name: "Services", href: "#services", icon: Briefcase },
+  { name: "Services", href: "/services", icon: Briefcase },
+  { name: "Web Development", href: "/web-development", icon: Code2 },
+  { name: "App Development", href: "/app-development", icon: Smartphone },
+  { name: "Digital Marketing", href: "/digital-solutions", icon: TrendingUp },
+  { name: "IT Solutions", href: "/it-solutions", icon: Cpu },
   { name: "Contact", href: "#contact", icon: PhoneCall },
 ];
 

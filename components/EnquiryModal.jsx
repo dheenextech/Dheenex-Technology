@@ -47,16 +47,21 @@ function Field({ label, icon: Icon, optional, children }) {
   );
 }
 
-export default function EnquiryModal({ isOpen, onClose }) {
-  const [type, setType] = useState("Student");
+/**
+ * Enquiry form. Service pages open it as a business enquiry for their service: defaultType "Client" and
+ * defaultService (one of SERVICES, or any other text, which is sent as "Other").
+ */
+export default function EnquiryModal({ isOpen, onClose, defaultType = "Student", defaultService = "App Development" }) {
+  const known = SERVICES.includes(defaultService);
+  const [type, setType] = useState(defaultType);
   const [formData, setFormData] = useState({
     name: "",
     email: "",
     mobile: "",
     collegeName: "",
     companyDetail: "",
-    serviceType: "App Development",
-    otherService: "",
+    serviceType: known ? defaultService : "Other",
+    otherService: known ? "" : defaultService,
   });
   const [loading, setLoading] = useState(false);
   const [success, setSuccess] = useState(false);

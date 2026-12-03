@@ -27,7 +27,7 @@ const navLinks = [
   { name: "About Us", href: "#about", icon: Info },
   { name: "How We Work", href: "#process", icon: Settings2 },
   { name: "Projects", href: "#projects", icon: Laptop },
-  { name: "Services", href: "#services", icon: Briefcase },
+  { name: "Services", href: "/services", icon: Briefcase },
   { name: "Courses", href: "#courses", icon: GraduationCap },
   { name: "Contact", href: "#contact", icon: PhoneCall },
 ];
@@ -151,7 +151,8 @@ export default function Navbar() {
       <nav
         className={clsx(
           "fixed top-0 inset-x-0 z-50 transition-all duration-300 flex flex-col",
-          scrolled || isOpen
+          // Other pages start with a dark hero, so the bar is solid there (the logo stays visible)
+          scrolled || isOpen || pathname !== "/"
             ? "bg-white/90 backdrop-blur-md shadow-sm"
             : "bg-transparent"
         )}

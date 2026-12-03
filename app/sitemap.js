@@ -1,8 +1,12 @@
 import { SITE_URL } from "@/lib/seo";
 
-/** /sitemap.xml: the public pages. Add new pages here. */
+import { SERVICES } from "@/data/services";
+
+/** /sitemap.xml: the public pages. Service pages come from data/services.js; add other new pages here. */
 const PAGES = [
   ["/", 1, "weekly"],
+  ["/services", 0.9, "monthly"],
+  ...SERVICES.map((s) => [`/${s.slug}`, 0.9, "monthly"]),
   ["/dheenex-one", 0.9, "weekly"],
   ["/dheenex-one/support", 0.5, "monthly"],
   ["/dheenex-one/help", 0.5, "monthly"],

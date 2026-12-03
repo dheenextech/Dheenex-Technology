@@ -22,7 +22,7 @@ export const viewport = {
 export const metadata = {
   metadataBase: new URL(SITE_URL),
   title: {
-    default: "DHEENEX TECHNOLOGY | Web Development, Mobile App & Digital Solutions in Perambalur, Tamil Nadu",
+    default: "DHEENEX TECHNOLOGY | IT Solutions, Digital Marketing & Web Development",
     template: "%s | DHEENEX TECHNOLOGY",
   },
   description: DESCRIPTION,
@@ -34,7 +34,7 @@ export const metadata = {
   category: "technology",
   formatDetection: { telephone: true, email: true, address: true },
   openGraph: {
-    title: "DHEENEX TECHNOLOGY | Web Development, Mobile App & Digital Solutions",
+    title: "DHEENEX TECHNOLOGY | IT Solutions, Digital Marketing & Web Development",
     description: DESCRIPTION,
     siteName: COMPANY,
     images: [{ url: "/dheenex-technology-og.jpg", width: 1200, height: 630, alt: "DHEENEX TECHNOLOGY: web development, mobile apps and digital solutions" }],
@@ -43,7 +43,7 @@ export const metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "DHEENEX TECHNOLOGY | Web Development, Mobile App & Digital Solutions",
+    title: "DHEENEX TECHNOLOGY | IT Solutions, Digital Marketing & Web Development",
     description: DESCRIPTION,
     images: ["/dheenex-technology-og.jpg"],
   },
@@ -52,6 +52,9 @@ export const metadata = {
     follow: true,
     googleBot: { index: true, follow: true, "max-video-preview": -1, "max-image-preview": "large", "max-snippet": -1 },
   },
+  // Google Search Console "HTML tag" check: set NEXT_PUBLIC_GOOGLE_SITE_VERIFICATION (the content="..." code) in Vercel.
+  // Not needed when the domain is verified with a DNS TXT record (see SEO.md).
+  ...(process.env.NEXT_PUBLIC_GOOGLE_SITE_VERIFICATION ? { verification: { google: process.env.NEXT_PUBLIC_GOOGLE_SITE_VERIFICATION } } : {}),
   other: {
     "geo.region": "IN-TN",
     "geo.placename": "Perambalur, Tamil Nadu, India",

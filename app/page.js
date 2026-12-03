@@ -13,11 +13,11 @@ import { DESCRIPTION, homeJsonLd, jsonLdHtml, pageMetadata } from "@/lib/seo";
 
 export const metadata = {
   ...pageMetadata({
-    title: "DHEENEX TECHNOLOGY | Web Development, Mobile App & Digital Solutions in Perambalur, Tamil Nadu",
+    title: "DHEENEX TECHNOLOGY | IT Solutions, Digital Marketing & Web Development",
     description: DESCRIPTION,
     path: "/",
   }),
-  title: { absolute: "DHEENEX TECHNOLOGY | Web Development, Mobile App & Digital Solutions in Perambalur, Tamil Nadu" },
+  title: { absolute: "DHEENEX TECHNOLOGY | IT Solutions, Digital Marketing & Web Development" },
 };
 
 export default function Home() {

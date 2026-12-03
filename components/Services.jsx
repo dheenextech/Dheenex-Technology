@@ -9,6 +9,7 @@ const PER_PAGE = 3; // services per swipe page on phones
 const services = [
   {
     title: "Custom Website Development",
+    href: "/web-development",
     description: "Custom websites built with modern technologies.",
     icon: Globe,
     color: "text-blue-500",
@@ -16,6 +17,7 @@ const services = [
   },
   {
     title: "Static Website Development",
+    href: "/web-development",
     description: "High-performance, SEO-friendly applications.",
     icon: Layout,
     color: "text-purple-500",
@@ -23,6 +25,7 @@ const services = [
   },
   {
     title: "Dynamic Website Development",
+    href: "/web-development",
     description: "Node.js, Express, MongoDB solutions.",
     icon: Database,
     color: "text-green-500",
@@ -30,6 +33,7 @@ const services = [
   },
   {
     title: "E-commerce Development",
+    href: "/web-development",
     description: "E-Commerce platforms with secure payment gateways.",
     icon: ShoppingCart,
     color: "text-yellow-500",
@@ -37,6 +41,7 @@ const services = [
   },
   {
     title: "product catalog development",
+    href: "/web-development",
     description: "Custom product catalogs for your business.",
     icon: MessageCircle,
     color: "text-pink-500",
@@ -44,6 +49,7 @@ const services = [
   },
   {
     title: "CRM Development",
+    href: "/it-solutions",
     description: "Custom CRM solutions for businesses.",
     icon: Store,
     color: "text-blue-500",
@@ -51,6 +57,7 @@ const services = [
   },
   {
     title: "Mobile App Development",
+    href: "/app-development",
     description: "Native and cross-platform apps (Android & iOS).",
     icon: Smartphone,
     color: "text-red-500",
@@ -58,6 +65,7 @@ const services = [
   },
   {
     title: "UI/UX Strategy & Design",
+    href: "/app-development",
     description: "User-centric design and intuitive prototyping.",
     icon: Palette,
     color: "text-cyan-500",
@@ -65,6 +73,7 @@ const services = [
   },
   {
     title: "Cloud infrastructure",
+    href: "/it-solutions",
     description: "Scalable cloud solutions and DevOps automation.",
     icon: Cloud,
     color: "text-indigo-500",
@@ -72,6 +81,7 @@ const services = [
   },
   {
     title: "API & Microservices",
+    href: "/it-solutions",
     description: "Secure, reliable, and scalable backend architectures.",
     icon: Waypoints,
     color: "text-teal-500",
@@ -79,6 +89,7 @@ const services = [
   },
   {
     title: "SEO & Digital Strategy",
+    href: "/digital-solutions",
     description: "Boost visibility and drive organic traffic.",
     icon: Search,
     color: "text-blue-500",
@@ -86,6 +97,7 @@ const services = [
   },
   {
     title: "AI & Automation Solutions",
+    href: "/digital-solutions",
     description: "Intelligent automation and AI-driven solutions.",
     icon: Bot,
     color: "text-blue-500",
@@ -93,6 +105,7 @@ const services = [
   },
   {
     title: "Cloud & Deployment Services",
+    href: "/it-solutions",
     description: "Seamless cloud migration and deployment strategies.",
     icon: Rocket,
     color: "text-blue-500",
@@ -100,6 +113,7 @@ const services = [
   },
   {
     title: "Business Management Software",
+    href: "/it-solutions",
     description: "Tailored software to streamline your business operations.",
     icon: Briefcase,
     color: "text-blue-500",
@@ -107,6 +121,7 @@ const services = [
   },
   {
     title: "IT Training & Internship Programs",
+    href: "/#courses",
     description: "Hands-on training and internships for aspiring professionals.",
     icon: GraduationCap,
     color: "text-blue-500",
@@ -135,8 +150,8 @@ export default function Services() {
         >
           {services.map((service, index) => (
             <Link
-              key={index}
-              href="#contact"
+              key={service.title}
+              href={service.href}
               className="group snap-start flex items-center gap-3.5 p-4 md:block md:p-8 bg-white dark:bg-black rounded-2xl border border-gray-100 dark:border-white/10 shadow-sm md:shadow-none hover:shadow-xl transition-all md:hover:-translate-y-1"
             >
               <div
@@ -153,6 +168,11 @@ export default function Services() {
           ))}
         </Swipe>
 
+        <div className="mt-8 md:mt-12 text-center">
+          <Link href="/services" className="inline-flex items-center gap-2 h-12 px-6 rounded-xl bg-blue-800 text-white font-semibold hover:bg-blue-700 transition-colors">
+            View all services <ArrowRight className="w-4 h-4" aria-hidden="true" />
+          </Link>
+        </div>
       </div>
     </section>
   );
