@@ -7,9 +7,10 @@ import Link from "next/link";
 import Image from "next/image";
 import { usePathname } from "next/navigation";
 import { Menu, X, ArrowRight, LogIn, Sparkles, Users, Award, Tag, HelpCircle, LifeBuoy, Globe, ChevronRight } from "lucide-react";
+import { ADMIN_URL } from "@/lib/apiUrl";
 
-// The live admin's sign-in page (NEXT_PUBLIC_ADMIN_URL overrides it). Never localhost: visitors don't have it.
-const ADMIN_LOGIN = `${(process.env.NEXT_PUBLIC_ADMIN_URL || "https://admin.dheenex.com").replace(/\/+$/, "")}/login`;
+// The admin's sign-in page: NEXT_PUBLIC_ADMIN_URL (see lib/apiUrl.js)
+const ADMIN_LOGIN = `${ADMIN_URL}/login`;
 
 const SECTIONS = [
   { id: "tour", label: "Product", hint: "See every screen", icon: Sparkles },
