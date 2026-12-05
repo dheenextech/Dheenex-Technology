@@ -22,7 +22,7 @@ export const SERVICES = [
       "Fast, SEO-friendly websites, e-commerce stores and web apps built with Next.js and React by DHEENEX TECHNOLOGY, Perambalur, Tamil Nadu.",
     keywords: [
       "web development company", "website development Perambalur", "web development Tamil Nadu", "website design company India",
-      "Next.js development", "React web development", "e-commerce website development", "business website design", "Dheenex web development",
+      "Next.js development", "React web development", "e-commerce website development", "business website design", "Dheenex web development", "Dheenex Technology web development", "Dheenex Technology website design",
     ],
     h1: "Web Development Services",
     tagline: "Fast, secure and search-friendly websites and web apps that bring your business more enquiries.",
@@ -82,7 +82,7 @@ export const SERVICES = [
       "SEO, Google Business Profile, social media, ads and business automation from DHEENEX TECHNOLOGY to help customers find and choose you.",
     keywords: [
       "digital marketing company Perambalur", "SEO services Tamil Nadu", "digital solutions company", "social media marketing",
-      "Google Business Profile optimisation", "Google Ads management", "business automation", "branding and design", "Dheenex digital marketing",
+      "Google Business Profile optimisation", "Google Ads management", "business automation", "branding and design", "Dheenex digital marketing", "Dheenex Technology digital marketing", "Dheenex Technology SEO",
     ],
     h1: "Digital Solutions & Digital Marketing",
     tagline: "SEO, marketing and automation that help customers find you, trust you and choose you.",
@@ -141,7 +141,7 @@ export const SERVICES = [
       "Android and iOS apps with React Native: customer, staff, booking and delivery apps with admin dashboards, by DHEENEX TECHNOLOGY.",
     keywords: [
       "mobile app development company", "app development Perambalur", "Android app development Tamil Nadu", "iOS app development India",
-      "React Native app development", "cross-platform app development", "delivery app development", "booking app development", "Dheenex app development",
+      "React Native app development", "cross-platform app development", "delivery app development", "booking app development", "Dheenex app development", "Dheenex Technology app development", "Dheenex Technology mobile apps",
     ],
     h1: "Mobile App Development Services",
     tagline: "Android and iOS apps your customers and staff will actually enjoy using.",
@@ -200,7 +200,7 @@ export const SERVICES = [
       "Custom software, CRM and ERP, cloud hosting, integrations and IT support from DHEENEX TECHNOLOGY, an IT company in Perambalur, Tamil Nadu.",
     keywords: [
       "IT solutions company", "IT company Perambalur", "software company Tamil Nadu", "custom software development India",
-      "CRM development", "ERP software development", "cloud hosting and DevOps", "SaaS development", "Dheenex IT solutions",
+      "CRM development", "ERP software development", "cloud hosting and DevOps", "SaaS development", "Dheenex IT solutions", "Dheenex Technology IT solutions", "Dheenex Technology software",
     ],
     h1: "IT Solutions & Custom Software",
     tagline: "Software, cloud and support that keep your business running smoothly and securely.",
@@ -258,5 +258,5 @@ export const SERVICES_HUB = {
   seoTitle: "Services: Web, App, Digital & IT Solutions",
   metaDescription:
     "DHEENEX TECHNOLOGY services: web development, mobile apps, digital marketing and SEO, and IT solutions for businesses across India.",
-  keywords: ["Dheenex services", "IT services company Perambalur", "web and app development company", "digital marketing and SEO", "custom software development", "IT solutions Tamil Nadu"],
+  keywords: ["Dheenex services", "Dheenex Technology services", "Dheenex Technology", "IT services company Perambalur", "web and app development company", "digital marketing and SEO", "custom software development", "IT solutions Tamil Nadu"],
 };

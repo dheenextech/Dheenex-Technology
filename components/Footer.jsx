@@ -47,7 +47,7 @@ const socialLinks = [
 
 const exploreLinks = [
   { name: "Home", href: "/", icon: Home },
-  { name: "About Us", href: "#about", icon: Info },
+  { name: "About Us", href: "/about", icon: Info },
   { name: "How We Work", href: "#process", icon: Settings2 },
   { name: "Projects", href: "#projects", icon: Laptop },
   { name: "Services", href: "/services", icon: Briefcase },

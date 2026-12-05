@@ -40,6 +40,19 @@ To add a service page: add an entry to `SERVICES` in `data/services.js`, then co
    `/services`, `/web-development`, `/digital-solutions`, `/app-development` and `/it-solutions`.
 5. Check **Pages** (indexing) after a few days for errors, and **Performance** for searches, clicks and positions.
 
+## When Google shows another company for "dheenex" or "dheenex technology"
+
+Google may answer "Showing results for dhinexis technology" because a similar name is better known to it. The site
+already gives Google the name everywhere: the home page heading, the `/about` page ("About Dheenex Technology"),
+page titles, and the company data (`ALT_NAMES` in `lib/seo.js`: Dheenex Technology, DheeneX Technology, Dheenex,
+Dheenex Tech). The rest is done outside the code, and it takes a few weeks:
+
+1. Search Console → **URL inspection** → request indexing for `https://www.dheenex.com/` and `https://www.dheenex.com/about`.
+2. Create the **Google Business Profile** with the name exactly "Dheenex Technology" and the website `https://www.dheenex.com`.
+   This is the strongest signal for name searches.
+3. Use the same name and website link on LinkedIn, Facebook, Instagram, WhatsApp Business, JustDial, IndiaMART and Sulekha.
+4. On visiting cards, proposals and emails, print `www.dheenex.com`, so people search and click the right site.
+
 Also helpful for "Dheenex" searches:
 
 - **Google Business Profile** (<https://business.google.com>) with the same name, address, phone and website as the

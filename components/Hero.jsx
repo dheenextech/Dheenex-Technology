@@ -61,7 +61,9 @@ export default function Hero() {
           </div>
 
           {/* HEADLINE */}
+          {/* The company name is part of the main heading so Google ties "Dheenex Technology" searches to this site */}
           <h1 className="text-[2rem] sm:text-4xl font-extrabold tracking-tight text-gray-900 leading-[1.15] lg:leading-[1.1]">
+            <span className="block mb-2 text-sm sm:text-base font-bold tracking-[0.18em] text-blue-800">DHEENEX TECHNOLOGY</span>
             Empowering Businesses Through <br className="hidden lg:block" />
             <span className="relative inline-block">
               <span className="relative z-10 text-transparent bg-clip-text bg-gradient-to-r from-blue-900 via-blue-600 to-blue-400">

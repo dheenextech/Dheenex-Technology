@@ -5,6 +5,7 @@ import { SERVICES } from "@/data/services";
 /** /sitemap.xml: the public pages. Service pages come from data/services.js; add other new pages here. */
 const PAGES = [
   ["/", 1, "weekly"],
+  ["/about", 0.9, "monthly"],
   ["/services", 0.9, "monthly"],
   ...SERVICES.map((s) => [`/${s.slug}`, 0.9, "monthly"]),
   ["/dheenex-one", 0.9, "weekly"],
