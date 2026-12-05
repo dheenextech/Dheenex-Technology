@@ -90,12 +90,13 @@ function MobileModel() {
   );
 }
 
-export default function About3DProduct() {
+export default function About3DProduct({ active = true }) {
   return (
     <div className="w-full h-[400px] sm:h-[500px] md:h-[600px] lg:h-[700px]">
       <Canvas
         camera={{ position: [0, 0, 6], fov: 45 }}
-        dpr={[1, 2]}
+        dpr={[1, 1.5]}
+        frameloop={active ? "always" : "never"}
         style={{ width: "100%", height: "100%" }}
       >
         {/* Lighting */}
@@ -116,6 +117,7 @@ export default function About3DProduct() {
           scale={10}
           blur={2}
           far={4}
+          frames={1}
         />
         <OrbitControls enableZoom={false} enablePan={false} />
       </Canvas>

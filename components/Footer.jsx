@@ -99,8 +99,8 @@ export default function Footer() {
             className="col-span-2 md:col-span-1"
           >
             <Link href="/" className="inline-block mb-6 group">
-              <img src="/dheenex-technology-logo.png" alt="DheeneX Technology" className="h-12 sm:h-14 w-auto object-contain group-hover:scale-105 transition-transform duration-300 dark:hidden" />
-              <img src="/dheenex-technology-logo-white.png" alt="DheeneX Technology" className="hidden h-12 sm:h-14 w-auto object-contain group-hover:scale-105 transition-transform duration-300 dark:block" />
+              <img src="/dheenex-technology-logo-sm.webp" alt="DheeneX Technology" width={300} height={56} loading="lazy" decoding="async" className="h-12 sm:h-14 w-auto object-contain group-hover:scale-105 transition-transform duration-300 dark:hidden" />
+              <img src="/dheenex-technology-logo-white-sm.webp" alt="DheeneX Technology" width={300} height={56} loading="lazy" decoding="async" className="hidden h-12 sm:h-14 w-auto object-contain group-hover:scale-105 transition-transform duration-300 dark:block" />
             </Link>
 
             <p className="text-gray-500 dark:text-gray-400 text-sm leading-relaxed mb-6 md:mb-8">

@@ -106,13 +106,14 @@ function LaptopModel() {
 }
 
 /* ---------------- Hero Section ---------------- */
-export default function Hero3DProduct() {
+export default function Hero3DProduct({ active = true }) {
   return (
     <div className="w-full h-full">
       <Canvas
         camera={{ position: [0, 1.5, 6], fov: 45 }}
         onCreated={({ camera }) => camera.lookAt(0, 0, 0)}
-        dpr={[1, 2]}
+        dpr={[1, 1.5]}
+        frameloop={active ? "always" : "never"}
       >
         <ambientLight intensity={1.2} />
         <directionalLight position={[8, 10, 5]} intensity={2} />
@@ -132,6 +133,7 @@ export default function Hero3DProduct() {
           scale={10}
           blur={2.5}
           far={4}
+          frames={1}
         />
 
         <OrbitControls enableZoom={false} enablePan={false} />

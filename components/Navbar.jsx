@@ -164,8 +164,8 @@ export default function Navbar() {
         <div className="max-w-6xl w-full mx-auto px-4 sm:px-6 lg:px-8 h-16 sm:h-20 flex items-center justify-between">
           {/* LOGO */}
           <Link href="/" className="flex items-center">
-            <img src="/dheenex-technology-logo.png" alt="DheeneX Technology" width={220} height={44} className="h-9 sm:h-11 w-auto max-w-[180px] sm:max-w-[220px] object-contain dark:hidden" />
-            <img src="/dheenex-technology-logo-white.png" alt="DheeneX Technology" width={220} height={44} className="hidden h-9 sm:h-11 w-auto max-w-[180px] sm:max-w-[220px] object-contain dark:block" />
+            <img src="/dheenex-technology-logo-sm.webp" alt="DheeneX Technology" width={234} height={44} className="h-9 sm:h-11 w-auto max-w-[180px] sm:max-w-[220px] object-contain dark:hidden" />
+            <img src="/dheenex-technology-logo-white-sm.webp" alt="DheeneX Technology" width={234} height={44} className="hidden h-9 sm:h-11 w-auto max-w-[180px] sm:max-w-[220px] object-contain dark:block" />
           </Link>
 
           {/* RIGHT ACTIONS */}
@@ -194,7 +194,7 @@ export default function Navbar() {
             {/* MENU HEADER */}
             <div className="w-full max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 h-16 sm:h-20 shrink-0 flex items-center justify-between">
               <Link href="/" onClick={() => setIsOpen(false)} className="flex items-center">
-                <img src="/dheenex-technology-logo.png" alt="DheeneX Technology" width={220} height={44} className="h-9 sm:h-11 w-auto max-w-[180px] sm:max-w-[220px] object-contain" />
+                <img src="/dheenex-technology-logo-sm.webp" alt="DheeneX Technology" width={234} height={44} className="h-9 sm:h-11 w-auto max-w-[180px] sm:max-w-[220px] object-contain" />
               </Link>
               <div className="flex items-center gap-3">
                 <button type="button" aria-label="Search" className="hidden sm:flex p-2 rounded-full hover:bg-gray-100 dark:hover:bg-white/10">

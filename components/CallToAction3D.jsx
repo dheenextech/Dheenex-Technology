@@ -89,9 +89,9 @@ function MonitorWithMouse() {
 }
 
 /** Monitor scene for the Contact section (loaded only on tablets/computers, see Lazy3D). */
-export default function CallToAction3D() {
+export default function CallToAction3D({ active = true }) {
   return (
-    <Canvas camera={{ position: [0, 0, 6], fov: 45 }} dpr={[1, 2]}>
+    <Canvas camera={{ position: [0, 0, 6], fov: 45 }} dpr={[1, 1.5]} frameloop={active ? "always" : "never"}>
       <ambientLight intensity={1.2} />
       <directionalLight position={[10, 10, 5]} intensity={2} />
       <directionalLight position={[-10, 10, -5]} intensity={1} color="#9333ea" />
@@ -106,6 +106,7 @@ export default function CallToAction3D() {
         scale={8}
         blur={2}
         far={4}
+        frames={1}
       />
       <OrbitControls enableZoom={false} enablePan={false} />
     </Canvas>
