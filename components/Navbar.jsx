@@ -17,6 +17,7 @@ import {
   Settings2,
   Laptop,
   GraduationCap,
+  UserPlus,
 } from "lucide-react";
 import { motion, AnimatePresence } from "framer-motion";
 import clsx from "clsx";
@@ -29,6 +30,7 @@ const navLinks = [
   { name: "Projects", href: "#projects", icon: Laptop },
   { name: "Services", href: "/services", icon: Briefcase },
   { name: "Courses", href: "#courses", icon: GraduationCap },
+  { name: "Careers", href: "/careers", icon: UserPlus },
   { name: "Contact", href: "#contact", icon: PhoneCall },
 ];
 

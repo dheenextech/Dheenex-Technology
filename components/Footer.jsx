@@ -23,6 +23,7 @@ import {
   Smartphone,
   TrendingUp,
   Cpu,
+  UserPlus,
 } from "lucide-react";
 
 const BLUE = "#0a3d9aff";
@@ -55,6 +56,7 @@ const exploreLinks = [
   { name: "App Development", href: "/app-development", icon: Smartphone },
   { name: "Digital Marketing", href: "/digital-solutions", icon: TrendingUp },
   { name: "IT Solutions", href: "/it-solutions", icon: Cpu },
+  { name: "Careers", href: "/careers", icon: UserPlus },
   { name: "Contact", href: "#contact", icon: PhoneCall },
 ];
 
