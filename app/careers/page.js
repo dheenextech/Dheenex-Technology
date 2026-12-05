@@ -91,7 +91,7 @@ export default async function CareersPage() {
           <h2 className="text-[1.75rem] leading-tight sm:text-3xl md:text-4xl font-bold mb-3">Open roles</h2>
           <p className="text-base md:text-lg text-gray-600 mb-8">
             {jobs.length
-              ? `${jobs.length} ${jobs.length === 1 ? "opening" : "openings"} right now. Tap a role to see the details and apply.`
+              ? `${jobs.length} open ${jobs.length === 1 ? "role" : "roles"}. Tap a role to see the details and apply.`
               : "We have no open roles right now. Send your resume below and we will contact you when a suitable role opens."}
           </p>
 
