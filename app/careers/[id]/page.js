@@ -15,9 +15,9 @@ export async function generateMetadata({ params }) {
   const { id } = await params;
   const job = await fetchJob(id);
   if (!job) return { title: "Job not found", robots: { index: false } };
-  const where = job.workMode === "Remote" ? "Remote" : job.location || "Perambalur";
+  const where = job.workMode === "Remote" ? "Remote" : job.location;
   return pageMetadata({
-    title: `${job.title} Job at Dheenex Technology (${where})`,
+    title: `${job.title} Job at Dheenex Technology${where ? ` (${where})` : ""}`,
     description: (job.summary || `${job.employmentType} ${job.title} role at Dheenex Technology. Apply online.`).slice(0, 160),
     path: `/careers/${job.id}`,
   });

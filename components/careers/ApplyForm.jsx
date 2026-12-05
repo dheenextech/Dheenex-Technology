@@ -1,7 +1,8 @@
 "use client";
 
-import { useRef, useState } from "react";
-import { CheckCircle2, FileText, GraduationCap, Link2, Loader2, Mail, MapPin, Phone, Send, Upload, User, Briefcase, Globe } from "lucide-react";
+import { useEffect, useRef, useState } from "react";
+import Link from "next/link";
+import { ArrowRight, CalendarCheck, CheckCircle2, FileText, GraduationCap, Link2, Loader2, Mail, MapPin, Phone, Send, Upload, User, Briefcase, Globe } from "lucide-react";
 import { API_URL } from "@/lib/apiUrl";
 
 const inputCls =
@@ -46,8 +47,14 @@ export default function ApplyForm({ jobId = "", jobTitle = "" }) {
   const [resume, setResume] = useState(null);
   const [loading, setLoading] = useState(false);
   const [error, setError] = useState("");
-  const [done, setDone] = useState(false);
+  const [done, setDone] = useState(null); // what was sent, shown on the success screen
   const fileRef = useRef(null);
+  const doneRef = useRef(null);
+
+  // The form is long: bring the success screen into view
+  useEffect(() => {
+    if (done) doneRef.current?.scrollIntoView({ behavior: "smooth", block: "center" });
+  }, [done]);
 
   const set = (key) => (e) => setForm((f) => ({ ...f, [key]: e.target.value }));
 
@@ -79,7 +86,15 @@ export default function ApplyForm({ jobId = "", jobTitle = "" }) {
     try {
       const res = await fetch(`${API_URL}/public/careers/apply`, { method: "POST", body });
       if (res.ok) {
-        setDone(true);
+        const data = await res.json().catch(() => null);
+        setDone({
+          jobTitle: data?.jobTitle || jobTitle || "General application",
+          name: form.name.trim(),
+          email: form.email.trim(),
+          mobile: form.mobile.trim(),
+          resume: resume?.name || "",
+          at: new Date().toLocaleString("en-IN", { day: "numeric", month: "short", year: "numeric", hour: "numeric", minute: "2-digit", timeZone: "Asia/Kolkata" }),
+        });
         setForm(EMPTY);
         setResume(null);
       } else if (res.status === 429) {
@@ -95,17 +110,74 @@ export default function ApplyForm({ jobId = "", jobTitle = "" }) {
   };
 
   if (done) {
+    const rows = [
+      ["Applied for", done.jobTitle],
+      ["Name", done.name],
+      ["Email", done.email],
+      ["Mobile", done.mobile],
+      ["Resume", done.resume || "Not attached"],
+      ["Sent on", done.at],
+    ];
     return (
-      <div className="text-center py-10 px-4" role="status">
-        <CheckCircle2 className="w-16 h-16 text-green-500 mx-auto mb-4" aria-hidden="true" />
-        <h3 className="text-2xl font-bold text-gray-900 mb-2">Application sent</h3>
-        <p className="text-gray-600 max-w-md mx-auto">
-          Thank you for applying{jobTitle ? ` for ${jobTitle}` : ""}. Our team will review your details and contact you if your profile
-          matches.
-        </p>
-        <button type="button" onClick={() => setDone(false)} className="mt-6 text-blue-700 font-semibold hover:underline">
-          Send another application
-        </button>
+      <div ref={doneRef} className="py-4 sm:py-6" role="status">
+        <div className="text-center">
+          <span className="inline-flex w-20 h-20 items-center justify-center rounded-full bg-green-50 mb-4">
+            <CheckCircle2 className="w-12 h-12 text-green-500" aria-hidden="true" />
+          </span>
+          <h3 className="text-2xl sm:text-3xl font-bold text-gray-900">Application submitted successfully</h3>
+          <p className="mt-2 text-gray-600 max-w-md mx-auto">
+            Thank you, {done.name.split(" ")[0]}. We have received your application and sent it to our hiring team.
+          </p>
+        </div>
+
+        <dl className="mt-8 rounded-2xl border border-gray-100 bg-gray-50 divide-y divide-gray-100 text-sm">
+          {rows.map(([k, v]) => (
+            <div key={k} className="flex flex-col sm:flex-row sm:items-center gap-0.5 sm:gap-4 px-5 py-3">
+              <dt className="sm:w-32 shrink-0 text-gray-500 font-medium">{k}</dt>
+              <dd className="text-gray-900 font-semibold break-all">{v}</dd>
+            </div>
+          ))}
+        </dl>
+
+        <div className="mt-8">
+          <h4 className="flex items-center gap-2 text-lg font-bold text-gray-900 mb-4">
+            <CalendarCheck className="w-5 h-5 text-blue-600" aria-hidden="true" /> What happens next
+          </h4>
+          <ol className="space-y-3">
+            {[
+              "Our hiring team reviews your profile and resume.",
+              "If your profile matches, we call or email you to schedule an interview.",
+              "After the interview, we share the result with you by phone or email.",
+            ].map((step, i) => (
+              <li key={step} className="flex gap-3 text-gray-700">
+                <span className="w-7 h-7 shrink-0 rounded-full bg-blue-600 text-white text-sm font-bold inline-flex items-center justify-center">{i + 1}</span>
+                <span className="pt-0.5">{step}</span>
+              </li>
+            ))}
+          </ol>
+          <p className="mt-4 text-sm text-gray-500">Please keep your phone reachable and check your email, including the spam folder.</p>
+        </div>
+
+        <div className="mt-8 rounded-2xl bg-blue-50 border border-blue-100 px-5 py-4 text-sm text-blue-950">
+          <p className="font-semibold mb-2">Questions about your application?</p>
+          <div className="flex flex-col sm:flex-row gap-2 sm:gap-6">
+            <a href="mailto:contact@dheenex.com" className="inline-flex items-center gap-2 font-semibold hover:underline">
+              <Mail className="w-4 h-4" aria-hidden="true" /> contact@dheenex.com
+            </a>
+            <a href="tel:+919361430865" className="inline-flex items-center gap-2 font-semibold hover:underline">
+              <Phone className="w-4 h-4" aria-hidden="true" /> +91 93614 30865
+            </a>
+          </div>
+        </div>
+
+        <div className="mt-8 flex flex-col sm:flex-row gap-3 justify-center">
+          <Link href="/careers#openings" className="inline-flex items-center justify-center gap-2 h-12 px-6 rounded-xl bg-blue-600 text-white font-bold hover:bg-blue-700 transition-colors">
+            See other open roles <ArrowRight className="w-4 h-4" aria-hidden="true" />
+          </Link>
+          <button type="button" onClick={() => setDone(null)} className="inline-flex items-center justify-center h-12 px-6 rounded-xl border border-gray-200 font-semibold text-gray-700 hover:bg-gray-50 transition-colors">
+            Send another application
+          </button>
+        </div>
       </div>
     );
   }
